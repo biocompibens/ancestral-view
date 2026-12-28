@@ -24,6 +24,7 @@ Requirements: [conda](https://docs.conda.io/en/latest/miniconda.html) (Miniconda
 git clone https://github.com/biocompibens/ancestral-view.git && cd ancestral-view
 conda create -n ancestralview python=3.10 && conda activate ancestralview
 python -m pip install -r requirements.txt   # the default torch build includes CUDA
+conda install -c conda-forge ffmpeg         # to write film.mp4 (else frames only)
 python ancestralview/download.py           # ~4 GB into weights/
 ```
 
@@ -40,6 +41,7 @@ conda create -n ancestralview python=3.10
 conda activate ancestralview
 python -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu124
 python -m pip install -r requirements.txt
+conda install -c conda-forge ffmpeg
 python ancestralview/download.py
 ```
 

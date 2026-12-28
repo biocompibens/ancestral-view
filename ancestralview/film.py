@@ -89,6 +89,8 @@ def main():
             if subprocess.run(base + codec + [f"{a.out}/film.mp4"], capture_output=True).returncode == 0:
                 break           # H.264 if this ffmpeg has it, else MPEG-4 part 2
     print(f"-> {a.out}/" + ("film.mp4 and frames/" if ff and os.path.exists(f"{a.out}/film.mp4") else "frames/"))
+    if not ff:
+        print("no ffmpeg found, so no film.mp4: install it with  conda install -c conda-forge ffmpeg  and run the command again")
 
 
 if __name__ == "__main__":
