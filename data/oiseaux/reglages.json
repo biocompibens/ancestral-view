@@ -1,0 +1,6 @@
+{
+ "bruit": 3,
+ "generateur": "oiseaux_allspecies_pas1000000_ema.pt",
+ "pas": 1000000,
+ "pose": "ancestralview/reference/pose_oiseaux.npy"
+}

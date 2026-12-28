@@ -1,0 +1,26 @@
+{
+ "repo": "biocompibens/ancestral-view",
+ "tag": "generators-1M",
+ "assets": {
+  "oiseaux_allspecies_pas1000000_ema.pt": {
+   "size": 1852880370,
+   "sha256": "5f0ced3d20ec7965834e4bf19249b5a75b73644b2181e47eb8d269965ff973d6"
+  },
+  "plantes_allspecies_pas1115007_ema.pt": {
+   "size": 1848402818,
+   "sha256": "0d04ceb1aa2dd14f1e062e93723a17c27762101c246ea41fc97e8a9597c269ce"
+  },
+  "oiseaux_holdout_pas0900000_ema.pt": {
+   "size": 1852880370,
+   "sha256": "b1cac2dec96ff3dd56edbcae28fbc69d0889fad20895ca92bf66a0a2f9bc5adc"
+  },
+  "plantes_holdout_pas0900000_ema.pt": {
+   "size": 1848401615,
+   "sha256": "b284b8a9ef8cbcd40f05a1cb2ba2cf033c2d2bb7c126130abe4bd57817867828"
+  },
+  "sd21-vae.tar": {
+   "size": 334653440,
+   "sha256": "20209cfc34defd327c73bfe4b77b28a455577f32be13bca2bd30edcce1cd4e22"
+  }
+ }
+}

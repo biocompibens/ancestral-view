@@ -1,0 +1,6 @@
+{
+ "bruit": 1,
+ "generateur": "plantes_allspecies_pas1115007_ema.pt",
+ "pas": 1115007,
+ "pose": "ancestralview/reference/pose_feuilles.npy"
+}

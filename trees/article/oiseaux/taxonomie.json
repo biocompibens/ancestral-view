@@ -1,0 +1,33 @@
+{
+ "especes": 5433,
+ "genre": {
+  "groupes": 1785,
+  "voisin_meme": 0.6620651573716179,
+  "hasard": 0.0013107185754865742,
+  "permutation_moy": 0.0015810785937787598,
+  "permutation_max": 0.0029449659488312166,
+  "especes_avec_apparente": 4573,
+  "voisin_meme_parmi_elles": 0.7865733654056418,
+  "rang_median_premier_apparente": 1.0
+ },
+ "famille": {
+  "groupes": 228,
+  "voisin_meme": 0.8882753543162157,
+  "hasard": 0.01641261455996153,
+  "permutation_moy": 0.016916988772317322,
+  "permutation_max": 0.02282348610344193,
+  "especes_avec_apparente": 5388,
+  "voisin_meme_parmi_elles": 0.8956941351150706,
+  "rang_median_premier_apparente": 1.0
+ },
+ "ordre": {
+  "groupes": 44,
+  "voisin_meme": 0.988404196576477,
+  "hasard": 0.3194873308725085,
+  "permutation_moy": 0.32005889931897663,
+  "permutation_max": 0.3296521258972943,
+  "especes_avec_apparente": 5427,
+  "voisin_meme_parmi_elles": 0.9894969596462134,
+  "rang_median_premier_apparente": 1.0
+ }
+}

@@ -1,0 +1,8 @@
+# tested with Python 3.10, CUDA GPUs (A100, L40S; V100 / RTX 8000 run in float16)
+torch==2.5.1
+numpy==1.26.4
+pillow>=10
+diffusers==0.35.1
+safetensors
+accelerate
+# optional: ffmpeg on the PATH to write film.mp4 (frames are written as PNG anyway)
