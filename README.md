@@ -83,7 +83,7 @@ observations; object segmented with Grounding DINO and SAM 2.1, checked by Qwen2
 of a Brownian motion on the 1 024-dimensional DINO space along the dated tree (M0), with the posterior variance giving the
 samples. The generator turns any DINO vector into an image. Full methods: the article.
 
-Harvest and training code: to be added. Licences of the iNaturalist images used for the analyses are listed with the data release.
+Licences of the iNaturalist images used for the analyses are listed with the data release.
 
 ## Licence
 
