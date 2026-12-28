@@ -16,11 +16,34 @@ from any node to any node, and the posterior samples of every ancestor. It conta
 
 ## Install
 
+Requirements: [conda](https://docs.conda.io/en/latest/miniconda.html) (Miniconda is enough), an NVIDIA GPU with a recent driver, and `git`.
+
+### Linux
+
 ```bash
+git clone https://github.com/biocompibens/ancestral-view.git && cd ancestral-view
 conda create -n ancestralview python=3.10 && conda activate ancestralview
-python -m pip install -r requirements.txt   # a CUDA build of torch for your GPU
+python -m pip install -r requirements.txt   # the default torch build includes CUDA
 python ancestralview/download.py           # ~4 GB into weights/
 ```
+
+### Windows
+
+Install Miniconda (installer from the link above, or `winget install Anaconda.Miniconda3`), then open **Anaconda Prompt**
+from the Start menu (or run `conda init powershell` once and reopen PowerShell). On Windows, torch must be installed from the
+PyTorch CUDA index first, otherwise pip installs a CPU-only build:
+
+```bat
+git clone https://github.com/biocompibens/ancestral-view.git
+cd ancestral-view
+conda create -n ancestralview python=3.10
+conda activate ancestralview
+python -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu124
+python -m pip install -r requirements.txt
+python ancestralview/download.py
+```
+
+The commands below are the same on both systems.
 
 ## Films along the tree
 
