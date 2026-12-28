@@ -78,7 +78,7 @@ python ancestralview/image.py birds "Geospiza magnirostris" "Camarhynchus pallid
 
 ## Method in brief
 
-Each species is the mean vector of the DINOv3 CLS of its images on a white background, after removing the 10% furthest from their geometric median (iNaturalist research-grade
+Each species is the mean vector of the DINOv3 CLS of its images on a white background (iNaturalist research-grade
 observations; object segmented with Grounding DINO and SAM 2.1, checked by Qwen2.5-VL). Ancestors are the posterior expectation
 of a Brownian motion on the 1 024-dimensional DINO space along the dated tree (M0), with the posterior variance giving the
 samples. The generator turns any DINO vector into an image. Full methods: the article.
